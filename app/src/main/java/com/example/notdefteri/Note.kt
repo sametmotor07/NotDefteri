@@ -6,7 +6,9 @@ data class Note(
     val id: Int,
     val title: String,
     val content: String,
-    val color: Int = 0
+    val color: Int = 0,
+    val pinned: Boolean = false,
+    val createdAt: Long = System.currentTimeMillis()
 )
 
 val noteColors = listOf(
